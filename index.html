@@ -736,7 +736,7 @@ const agentReach = {
         document.getElementById('arReddit').textContent = this.stats.reddit;
         document.getElementById('arWiki').textContent = this.stats.wiki;
         document.getElementById('arStatus').textContent = `✅ Activo`;
-        Diagnostico.log(`Agent-Reach: G${r.github.length} R${r.reddit.length} W${r.wiki.length}`, 'ok');
+        Diagnostico.log(`Agent-Reach: G${r.github.length} R${r.reddit.length} W${r.wiki.length}`, 'ok'); if (window.EvoGlobal && EvoGlobal.registrarPaso) EvoGlobal.registrarPaso('Agent-Reach', `G${r.github.length} R${r.reddit.length} W${r.wiki.length}`, 0);
         return r;
     }
 };
